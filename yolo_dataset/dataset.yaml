@@ -1,0 +1,11 @@
+# Car and License Plate Detection Dataset
+path: C:/xampp/htdocs/Plate_recognization/yolo_dataset
+train: images/train
+val: images/val
+
+# Classes
+names:
+  0: car
+  1: license_plate
+
+nc: 2

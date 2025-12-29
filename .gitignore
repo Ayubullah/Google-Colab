@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Model files (large - use Git LFS or exclude)
+*.pt
+*.pth
+*.onnx
+runs/
+weights/
+
+# Dataset (large - exclude or use Git LFS)
+yolo_dataset/images/
+yolo_dataset/labels/
+yolo_dataset/*.cache
+
+# Output files
+detected_cars/
+output/
+*.mp4
+*.avi
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
